@@ -1,0 +1,33 @@
+{
+ "n": 3649,
+ "name": "Islands & Archipelagos Field Practice Coach",
+ "function": "plans a gentle field-practice routine for island hops: sessions, waypoints, review time and a 4-week goal",
+ "palette": "#2dd4bf",
+ "layout": "pilltop",
+ "port": 36490,
+ "defaults": [
+  3.0,
+  45.0,
+  8.0,
+  25.0
+ ],
+ "result": [
+  2.25,
+  24.0,
+  33.75,
+  12.0
+ ],
+ "inputs": [
+  "Practice sessions per week",
+  "Minutes per session",
+  "Waypoints per session",
+  "Review share (%)"
+ ],
+ "outputs": [
+  "Practice hours per week",
+  "Waypoints per week",
+  "Review minutes per week",
+  "4-week sessions goal"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M18 88 #2dd4bf36 62 84 62 102 88 #2dd4bf84 100 36 100 18 88Z\" fill=\"#2dd4bf\"/><path d=\"M60 70 #2dd4bf58 48 44 38 28 40 M60 70 #2dd4bf64 46 80 36 94 40\" fill=\"none\" stroke=\"#2dd4bf\" stroke-width=\"7\" stroke-linecap=\"round\"/></svg>"
+}
